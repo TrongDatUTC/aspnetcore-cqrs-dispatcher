@@ -1,6 +1,6 @@
 # CQRS in ASP.NET Core
 
-[![CI](https://github.com/TrongDatUTC/cqrs-impl/actions/workflows/ci.yml/badge.svg)](https://github.com/TrongDatUTC/cqrs-impl/actions/workflows/ci.yml)
+[![CI](https://github.com/TrongDatUTC/aspnetcore-cqrs-dispatcher/actions/workflows/ci.yml/badge.svg)](https://github.com/TrongDatUTC/aspnetcore-cqrs-dispatcher/actions/workflows/ci.yml)
 ![.NET](https://img.shields.io/badge/.NET-6.0-512BD4?logo=dotnet)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
